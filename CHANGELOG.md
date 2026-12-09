@@ -1,5 +1,6 @@
-# Changelog
-
-- dashboard page
+# Changelog
+
+- dashboard page
 - cors fix
 - pagination
+- layout fix
